@@ -15,7 +15,7 @@ A simple photography-themed sidebar website built using HTML and CSS.
 
 ## Project Structure
 PhotoVerse/
-├── index.html
+├── Photoverse.html
 ├── style.css
 ├── photo.jpg
 └── README.md
