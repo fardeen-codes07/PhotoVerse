@@ -1,2 +1,24 @@
-# PhotoVerse
-A responsive photography gallery sidebar built using HTML and CSS.
+# PhotoVerse 📸
+
+A simple photography-themed sidebar website built using HTML and CSS.
+
+## Features
+- Responsive sidebar navigation
+- Dark theme design
+- Background image
+- Social media icons
+- Clean and modern UI
+
+## Technologies Used
+- HTML5
+- CSS3
+
+## Project Structure
+PhotoVerse/
+├── index.html
+├── style.css
+├── photo.jpg
+└── README.md
+
+## Author
+Fardeen Mohammed
